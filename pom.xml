@@ -5,7 +5,6 @@
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
-
     <groupId>com.example</groupId>
     <artifactId>AppiumTest_HA</artifactId>
     <version>1.0-SNAPSHOT</version>
@@ -17,12 +16,14 @@
     </properties>
 
     <dependencies>
+        <!-- Appium Java Client -->
         <dependency>
             <groupId>io.appium</groupId>
             <artifactId>java-client</artifactId>
             <version>10.1.1</version>
         </dependency>
 
+        <!-- TestNG -->
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
@@ -33,6 +34,7 @@
 
     <build>
         <plugins>
+            <!-- Compiler Plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -43,6 +45,7 @@
                 </configuration>
             </plugin>
 
+            <!-- Surefire Plugin (chạy test) -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
@@ -50,10 +53,10 @@
                 <configuration>
                     <includes>
                         <include>**/*Test.java</include>
-                        <include>**/FirstAppiumTest.java</include>
                     </includes>
                 </configuration>
             </plugin>
         </plugins>
     </build>
+
 </project>
