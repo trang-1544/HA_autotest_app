@@ -16,7 +16,7 @@ public class FirstAppiumTest {
         options.setCapability("appium:androidHome", "/home/trang/Android/Sdk");
 
         // Đường dẫn chuẩn tới file app thực tế của bạn
-        String appPath = System.getProperty("user.dir") + "/apps/app-honganhdev-profile.apk";
+        String appPath = System.getProperty("user.dir") + "/apps/app-honganhdev-debug.apk";
         options.setApp(appPath);
 
         // Khởi tạo driver để kết nối tới Appium Server
