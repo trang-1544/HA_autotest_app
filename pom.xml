@@ -20,8 +20,30 @@
         <dependency>
             <groupId>io.appium</groupId>
             <artifactId>java-client</artifactId>
-            <version>10.1.1</version>
+            <version>8.6.0</version>
         </dependency>
+
+        <!-- Selenium (phải khớp với java-client 8.x) -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>4.13.0</version>
+        </dependency>
+
+        <!-- Appium Flutter Integration Java Client -->
+        <dependency>
+            <groupId>io.github.5v1988</groupId>
+            <artifactId>appium-flutter-client</artifactId>
+            <version>1.0.5</version>
+        </dependency>
+
+        <!-- SLF4J để tắt warning -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <version>2.0.13</version>
+        </dependency>
+
 
         <!-- TestNG -->
         <dependency>
